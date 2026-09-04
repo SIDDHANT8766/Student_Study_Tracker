@@ -72,7 +72,7 @@ class StudyTracker
         System.out.println("Please provide the description of the study : ");
         String desc = sobj.nextLine();
 
-        StudyLog studyobj = new StudyLog(Dateobj, sub, dur, desc);
+        StudyLog studyobj = new StudyLog(Dateobj, sub, dur, desc);  // StudyLog odject creation
 
         Database.add(studyobj);
 
