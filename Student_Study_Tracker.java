@@ -224,7 +224,7 @@ class StudyTracker
         // Display the details as per subject
         for(String str : tobj.keySet())
         {
-            System.out.println("Subject : "+str+" Total study durstion : "+tobj.get(str));
+            System.out.println("Subject : "+str+" Total study duration : "+tobj.get(str));
         }
 
         System.out.println("--------------------------------------------------------");        
@@ -289,7 +289,7 @@ class Student_Study_Tracker
                     break;
 
                 default:
-                    System.out.println("Please enter velid option");
+                    System.out.println("Please enter valid option");
                     break;
                 
             }
