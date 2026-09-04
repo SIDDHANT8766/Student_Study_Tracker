@@ -261,7 +261,7 @@ class Student_Study_Tracker
             {
                 // Insert new Study log
                 case 1 :
-                    stobj.InsertLog();;
+                    stobj.InsertLog();
                     break; 
 
                     // 
